@@ -41,13 +41,14 @@ https://machinelearningmastery.com/setup-python-environment-machine-learning-dee
     ```
 [Back to Top](#table-of-contents)
 
-# Pytorch installation on `thatchroof` <a name="Pytorch_Thatchroof"></a>
+# Pytorch installation on your local machine <a name="Pytorch_Thatchroof"></a>
 * Date Added: 9 October 2020
 
 ## Prerequisites
-* Install from source if CUDA capability is less than cc37 (August 19, 2020).
 
-* Install cuDNN.
+* Install from source if CUDA capability is less than `cc37` (August 19, 2020).
+
+* Install `cuDNN`.
 
 * Remove existing installation of pytorch, torchvision:
     ```Shell
@@ -102,7 +103,7 @@ https://machinelearningmastery.com/setup-python-environment-machine-learning-dee
 
 1. Download distribution by selecting libtorch links in: https://pytorch.org/get-started/locally/
 
-2. Copy libtorch folder to your working directory
+2. Copy `libtorch` folder to your working directory
 
 3.	Make a sample cpp code to call a tensor (called example-app.cpp)
     ```C++
