@@ -4,10 +4,6 @@
 
 * Date added: 15 October, 2020
 
-# Table of Content
-* [Training & Courses](#training_courses)
-* [Theory & Advanced topics](#theory_advanced)
-
 # Training & Courses <a name="training_courses"></a>
 
 * Google AI's crash course for beginners and intermediate (use as a refresher) researchers:
