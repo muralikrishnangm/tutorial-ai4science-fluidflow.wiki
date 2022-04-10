@@ -17,6 +17,8 @@ https://machinelearningmastery.com/
     * Start here if you atleast know the bare minimum basics of ML. I am big beliver of hand-on approach (for ML). This tutorial gives you an encouraging begining to ML. I personally like to start with Keras and then move to PyTorch:
     https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/
 
+* Note to OLCF Science Engagement staff: Some material on basics of ML by a previous study group - https://code.ornl.gov/SciComp/Core/-/wikis/Machine-Learning-Study-Group
+
 [Back to Top](#table-of-content)
 
 # Theory & Advanced topics <a name="theory_advanced"></a>
